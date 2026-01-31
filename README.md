@@ -120,4 +120,4 @@ To run this project, you need a webcam for capturing real-time images. Install P
 
 ## Contributors
 
-- **Shivam Singh**
+- **Ankit Raj**
